@@ -3,8 +3,17 @@
 ## What is it for
 This script is for Linux/UNIX system admins to quickly and efficiently scan large list of hosts in the environment, run different pre-built checks on them, execute command through ssh and generate report of the findings.
 
-## How does it work
+## Features
+* Basic functions: ping check, ssh check, console check, configuration check, execute command, login check (local user),
+  health check (cpu, uptime, active sessions, local volumes), mount check (read only fs), port scan, report generation.
+* Interactive and very easy to use.
+* Runs simultaneous background process.
+* Smart enough to run functions step by step (e.g. before performing ssh check, it performs ping check first).
+* Anyone can modify the global variables, add or delete functions (it's customizable).
+* Best feature is, it can create a fully featured website for the reports it has generated to make it easier to browse.
 
+## How does it work
+I will be uploading a video on it soon...
 
 ## Requirements, pre-checks and pre-configuration
 Most of the functions in this script runs ssh. So the basic requirements are:
