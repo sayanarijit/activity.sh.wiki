@@ -17,20 +17,20 @@ Most of the functions in this script runs ssh. So the basic requirements are:
 ```
 wget https://github.com/sayanarijit/activity.sh/archive/master.zip
 ```
-2. Extract zip
+1. Extract zip
 ```
 unzip master.zip
 ```
-3. Modify script
+1. Modify script
 ```
 cd activity.sh-master
-vi activity.sh
+vim activity.sh
 ```
-4. Create path for website on webserver
+1. Create path for website on webserver
 ```
 sudo mkdir -p "/var/www/html/activity-reports"       # Assuming localhost is the webserver (must be running php)
 ```
-5. Run script
+1. Run script
 ```
 chmod +x activity.sh
 ./activity.sh
