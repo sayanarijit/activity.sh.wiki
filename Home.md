@@ -1,7 +1,8 @@
 # activity.sh
 
-## What it is for
+## What is it for
 This script is for Linux/UNIX system admins to quickly and efficiently scan large list of hosts in the environment, run different pre-built checks on them, execute command through ssh and generate report of the findings.
+
 ## Requirements, pre-checks and pre-configuration
 Most of the functions in this script runs ssh. So the basic requirements are:
 * Required tools/programs that must be installed are: bash, ping, ssh (with sudo access), ssh-keygen (with sudo access), scp (with sudo access), sshpass, timeout, grep, cut, awk, xargs, find, nc.
@@ -10,3 +11,27 @@ Most of the functions in this script runs ssh. So the basic requirements are:
 * A directory with enough disk space must be mentioned in "REPORT_DIR" variable where all the generated reports will be stored. (by default it is user's home directory).
 * A reference server must be mentioned in "REFERENCE_SERVER" to validate passwords of users running this script and a personal UNIX/Linux web server is recommended to be mentioned in "WEBSERVER" variable along with website directory mentioned in "WEBSITE_PATH" variable to publish the generated reports on website (by default localhost is mentioned). These servers must be accessible through ssh with root login without needing root password.
 * If the activity.php file needs to be moved to any other directory, make sure it is mentioned in "WEBPAGE_FILE" variable.
+
+## How to setup
+1. [Download zip file] (https://github.com/sayanarijit/activity.sh/archive/master.zip)
+```
+wget https://github.com/sayanarijit/activity.sh/archive/master.zip
+```
+2. Extract zip
+```
+unzip master.zip
+```
+3. Modify script
+```
+cd activity.sh-master
+vi activity.sh
+```
+4. Create path for website on webserver
+```
+sudo mkdir -p "/var/www/html/activity-reports"       # Assuming localhost is the webserver (must be running php)
+```
+5. Run script
+```
+chmod +x activity.sh
+./activity.sh
+```
