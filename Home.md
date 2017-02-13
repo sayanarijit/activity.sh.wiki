@@ -1,10 +1,10 @@
 # activity.sh
 
-## What is it for
-This script is for Linux/UNIX system admins to quickly and efficiently scan large list of hosts in the environment, run different pre-built checks on them, execute command through ssh and generate report of the findings.
-
 ![activity.sh command-line view view](https://github.com/sayanarijit/activity.sh/blob/master/activity.sh-commandline.png?raw=true)
 ![activity.sh browser view](https://github.com/sayanarijit/activity.sh/blob/master/activity.sh-browser.png?raw=true)
+
+## What is it for
+This script is for Linux/UNIX system admins to quickly and efficiently scan large list of hosts in the environment, run different pre-built checks on them, execute command through ssh and generate report of the findings.
 
 ## Features
 * Basic functions: ping check, ssh check, console check, configuration check, execute command, login check (local user),
